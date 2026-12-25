@@ -5,3 +5,5 @@ iptv-pro
 iptv-online
 smart-iptv-aktywacja
 operatorzy-iptv-w-polsce
+iptv-smarter-pro
+iptv-subscription

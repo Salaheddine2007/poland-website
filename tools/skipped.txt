@@ -7,3 +7,4 @@ smart-iptv-aktywacja
 operatorzy-iptv-w-polsce
 iptv-smarter-pro
 iptv-subscription
+ss-iptv-smart-tv
